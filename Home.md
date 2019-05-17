@@ -23,3 +23,4 @@ As the image shows above, both Bluetooth module and Accelerometer sensor need to
 During this project, I spent a lot of time on code uploading. I didn't know it is necessary remove the chip on arduino uno or it could not upload the data to Lily pad. Also, through I was trying to upload the code to Lily pad, the uploading board still need to be arduino uno since the the code uploads through uno. That is an interesting part in my project.
 
 For improvement, I will try to build a more complex mobile app which is allow the user to input their personal information such as height and weight. So, the calorie burn will become more accurate. 
+![](https://www.youtube.com/watch?v=Ejle4_1jcVY)
