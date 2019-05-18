@@ -7,7 +7,8 @@ The idea is, using a small arduino module which can be attached on a bracelet to
 To get this goal, two devices must be used. One is a Bluetooth module HC-05 and another is Accelerometer sensor ADXL335.
 The arduino module I choose is Lily pad, since it is small enough to carry.
 
-On the mobile part, the application I used is ardutooth.
+On the mobile part, the application I used is ardutooth. The detected data will automatic display on the app after transferring. When download the app, user need to set the name of the each rows.
+![](https://github.com/xur6/ECE387-Final/blob/master/WeChat%20Image_20190517195507.jpg)
 
 On the arduino part, three module will be discussed.
 Firstly, about the Lily pad, before connecting each module to the Lily pad, uploading the arduino code to the Lily pad through a arduino uno. Before uploading code, it is important to remove the chip on the arduino uno or it will not allow to upload code to Lily pad. For the calculation of calories burn, different weight and height may cause different calorie consumption. I used a model which is similar with myself, which is 49 calories burn per 1000 steps and I assumed the unit step length as half meter. (https://www.verywellfit.com/pedometer-steps-to-calories-converter-3882595).
