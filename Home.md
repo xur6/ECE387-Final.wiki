@@ -8,6 +8,7 @@ To get this goal, two devices must be used. One is a Bluetooth module HC-05 and 
 The arduino module I choose is Lily pad, since it is small enough to carry.
 
 On the mobile part, the application I used is ardutooth. The detected data will automatic display on the app after transferring. When download the app, user need to set the name of the each rows.
+(https://play.google.com/store/apps/details?id=com.frederikhauke.ArduTooth&hl=en)
 ![](https://github.com/xur6/ECE387-Final/blob/master/WeChat%20Image_20190517195507.jpg)
 (I don't understand why it automatically rotate my image and I don't know how to modify it)
 
